@@ -1,0 +1,5 @@
+# One ticker per line. Lines starting with # are comments and are ignored.
+AAPL
+MSFT
+TSLA
+NVDA
